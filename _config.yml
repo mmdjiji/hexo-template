@@ -13,7 +13,9 @@ timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://std.ac/hexo-template
+#url: https://mmdjiji.github.io/hexo-template
+root: /
+relative_link: true
 permalink: :title/
 permalink_defaults:
 pretty_urls:
