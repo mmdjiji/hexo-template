@@ -15,7 +15,6 @@ timezone: ''
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
 #url: https://mmdjiji.github.io/hexo-template
 root: /
-relative_link: true
 permalink: :title/
 permalink_defaults:
 pretty_urls:
@@ -43,7 +42,7 @@ external_link:
 filename_case: 0
 render_drafts: false
 post_asset_folder: false
-relative_link: false
+relative_link: true
 future: true
 highlight:
   enable: true
@@ -105,5 +104,3 @@ theme: landscape
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: ''
-
-root: /hexo-template
