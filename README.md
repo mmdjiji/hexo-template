@@ -4,7 +4,7 @@
 
 > A fast, simple & powerful blog framework, powered by [Node.js](https://nodejs.org). Here is the template of it.
 
-[Demo](https://std.ac/hexo-template) |
+[Demo](https://mmdjiji.github.io/hexo-template) |
 [Official Website](https://hexo.io) |
 [Documentation](https://hexo.io/docs/) |
 [GitHub](https://github.com/mmdjiji/hexo-template)
@@ -15,7 +15,7 @@ Use this template and create your repository, there are two lines to modify in `
 
 1. Set your site url at **line 16**. For example, if you use GitHub Page, set url as `https://username.github.io/project`:
 ```yml
-url: https://std.ac/hexo-template
+url: https://mmdjiji.github.io/hexo-template
 ```
 
 2. Set your project name at **line 107**, if your project name is `username` or `username.github.io`, just remove it at the end of `_config.yml`:
